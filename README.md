@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # TRACI - the Tool for the Reduction and Assessment of Chemical and other environmental Impacts.
 
 ![TRACI](https://www.epa.gov/sites/production/files/2013-06/epa_seal_verysmall_trim.gif)
